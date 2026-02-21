@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Profile</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family:'Segoe UI',sans-serif;
+            background:linear-gradient(135deg,#0a0f1a,#0f2740,#1b3a57);
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            color:white;
+        }
+
+        .container{
+            width:900px;
+            background:#0b0b0b;
+            border-radius:18px;
+            overflow:hidden;
+            display:flex;
+            box-shadow:0 0 40px rgba(0,0,0,0.7);
+        }
+
+        /* LEFT PANEL */
+        .left{
+            width:40%;
+            background:#070707;
+            padding:35px 25px;
+            text-align:center;
+            border-right:1px solid #1e90ff;
+        }
+
+        .left img{
+            width:170px;
+            height:170px;
+            border-radius:50%;
+            border:5px solid #1e90ff;
+            object-fit:cover;
+            margin-bottom:15px;
+        }
+
+        .name{
+            font-size:22px;
+            font-weight:600;
+            color:#4db8ff;
+            margin-bottom:20px;
+        }
+
+        .contact{
+            text-align:left;
+            margin-top:25px;
+        }
+
+        .contact p{
+            background:#111;
+            padding:10px;
+            margin:8px 0;
+            border-left:4px solid #1e90ff;
+            border-radius:6px;
+            font-size:14px;
+        }
+
+        .label{
+            color:#87cefa;
+            font-weight:bold;
+        }
+
+        /* RIGHT PANEL */
+        .right{
+            width:60%;
+            padding:40px;
+        }
+
+        .section-title{
+            color:#4db8ff;
+            font-size:20px;
+            margin-bottom:15px;
+            border-bottom:2px solid #1e90ff;
+            padding-bottom:5px;
+        }
+
+        .info-box{
+            background:#111;
+            padding:14px;
+            margin:12px 0;
+            border-radius:8px;
+            border-left:4px solid #1e90ff;
+        }
+
+        .info-box span{
+            color:#87cefa;
+            font-weight:bold;
+        }
+
+        footer{
+            margin-top:25px;
+            font-size:12px;
+            color:#aaa;
+            text-align:center;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- LEFT SIDE -->
+    <div class="left">
+        <img src="mypicture.jpg">
+
+        <div class="name">JENNIFER B. MAGLINTE</div>
+        <div class="section-title">Personal Information</div>
+
+        <div class="contact">
+            <p><span class="label">Home Address:</span> Purok 2, Kapatagan, Lanao del Norte, 9214 </p>
+            <p><span class="label">Phone:</span> 09682096317</p>
+            <p><span class="label">Email:</span> jennifer.maglinte@nmsc.edu.ph </p>
+            <p><span class="label">GitHub:</span> github.com/jennifermaglinte-p</p>
+        </div>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="right">
+
+        <div class="section-title">Professional Information</div>
+
+        <div class="info-box">
+            <span>Company:</span> Iligan Computer Institute, Inc. - Kapatagan Branch
+        </div>
+
+        <div class="info-box">
+            <span>Designation:</span> Faculty
+        </div>
+
+        <div class="info-box">
+            <span>Work Address:</span> Purok 13, Poblacion, Kapatagan, Lanao del Norte, 9214
+        </div>
+
+        <div class="section-title">Educational Attainment</div>
+        <div class="info-box">
+            <span>Current Specialization:</span> Masters of Science in Information Technology
+        </div>
+
+        <div class="info-box">
+            <span>Degree Earned:</span> Bachelor of Science in Information System
+        </div>
+
+
+
+        <footer>
+            © 2026 Personal Web Profile
+        </footer>
+
+    </div>
+
+</div>
+
+</body>
+</html>
